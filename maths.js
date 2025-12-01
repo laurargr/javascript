@@ -3,7 +3,7 @@ function add (a, b) {
 }
 
 function subtract (a, b) {
-    return ((b)-(a));
+    return (b - a) * -1;
 }
 
 function multiply (a, b) {
