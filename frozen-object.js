@@ -1,4 +1,4 @@
-const String = obj = Object.freeze({
+const obj = Object.freeze({
         isMarried: true,
         age: 30,
         middleName: undefined,
