@@ -1,2 +1,2 @@
-let large = 9007199254740991;
+let large = 1.7976931348623157e+308;
 const little = 5e-324;
