@@ -1,2 +1,2 @@
 let large = 1000000;
-let little = 0.000001;
+const little = 1;
