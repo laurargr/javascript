@@ -1,2 +1,2 @@
-let large = 1000000;
-const little = 1;
+let large = Number.MAX_SAFE_INTEGER;
+const little = Number.MIN_SAFE_INTEGER;
