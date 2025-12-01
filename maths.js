@@ -1,5 +1,3 @@
-const a = Number;
-const b = Number;
 function add (a, b) {
     return a + b;
 }
