@@ -1,2 +1,2 @@
 let cartTotal = 1;
-const taxRate = 0.07;
+const taxRate = 7;
