@@ -1,4 +1,4 @@
-createPerson = (firstName, lastName, age)=> {
+const createPerson = (firstName, lastName, age)=> {
     const person = {
         firstName: firstName,
         lastName: lastName,
