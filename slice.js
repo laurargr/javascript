@@ -20,6 +20,7 @@ const extractContent = (content, start, end) => {
     if (!start && !end) return content;
 
     let i = start ? lower.indexOf(start) : 0;
+    //check is start exists or if its null
     let j = end ? lower.lastIndexOf(end) : lower.length - 1;
 
     if (i === -1) return "";
@@ -29,4 +30,3 @@ const extractContent = (content, start, end) => {
     return content.slice(i, j + end.length);
 };
 
-console.log(extractContent('2bbuQMBd', 'u', 'b'));
