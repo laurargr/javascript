@@ -1,35 +1,30 @@
 const extractContent = (content, start, end) => {
-    // -------- ARRAY CASE --------
     if (Array.isArray(content)) {
-        const lower = content.map(item => item.toLowerCase());
-        const startLower = start?.toLowerCase();
-        const endLower = end?.toLowerCase();
-
         if (!start && !end) return [];
 
-        const i = start ? lower.indexOf(startLower) : 0;
-        const j = end ? lower.indexOf(endLower) : content.length;
+        const lower = content.map(c => c.toLowerCase());
+        start = start.toLowerCase();
+        end = end.toLowerCase();
 
-        if (i === -1 || j === -1 || j <= i) return [];
+        const i = lower.indexOf(start);
+        const j = lower.indexOf(end);
 
-        return content.slice(i, j);
+        if (i === -1 || j === -1) return [];
+        return content.slice(i, j + 1);
     }
 
-    // -------- STRING CASE --------
     const lower = content.toLowerCase();
-    const startLower = start?.toLowerCase();
-    const endLower = end?.toLowerCase();
+    start = start.toLowerCase();
+    end = end.toLowerCase();
 
     if (!start && !end) return content;
 
-    let i = start ? lower.indexOf(startLower) : 0;
-    let j = end ? lower.indexOf(endLower, i + (start?.length || 0)) : content.length;
+    let i = start ? lower.indexOf(start) : 0;
+    let j = end ? lower.indexOf(end) : lower.length - 1;
 
-    if (i === -1 && j === -1) return '';
     if (i === -1) return content.slice(-1);
-    if (j === -1) return content.slice(-1);
 
-    if (j <= i) return '';
+    if (j === -1) j = lower.length - 1;
 
-    return content.slice(i, j);
+    return content.slice(i, j + end.length);
 };
