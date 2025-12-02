@@ -22,7 +22,7 @@ const extractContent = (content, start, end) => {
     let i = start ? lower.indexOf(start) : 0;
     let j = end ? lower.lastIndexOf(end) : lower.length - 1;
 
-    if (i === -1) return content.slice(-1);
+    if (i === -1) return "";
 
     if (j === -1) j = lower.length - 1;
 
