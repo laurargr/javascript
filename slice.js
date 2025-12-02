@@ -28,3 +28,5 @@ const extractContent = (content, start, end) => {
 
     return content.slice(i, j + end.length);
 };
+
+console.log(extractContent('2bbuQMBd', 'u', 'b'));
