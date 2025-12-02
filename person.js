@@ -1,8 +1,8 @@
-createPerson = (a, b, c) => {
+createPerson = (firstName, lastName, age)=> {
     const person = {
-        firstName: a,
-        lastName: b,
-        age: c
+        firstName: firstName,
+        lastName: lastName,
+        age: age
     };
     return person;
 }
