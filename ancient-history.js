@@ -8,7 +8,10 @@ function classifyDate(dataParam) {
    const dataYear = dataParam.getFullYear();
    const currentYear = currentData.getFullYear();
 
-   if (dataYear < currentYear) {
+   const oneYearAgo = currentData
+   oneYearAgo.setFullYear(currentYear -1);
+
+   if (dataParam.getTime <= oneYearAgo.getTime) {
       return "ancient";
    }
 
