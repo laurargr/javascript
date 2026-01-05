@@ -11,7 +11,7 @@ function classifyDate(dataParam) {
    const oneYearAgo = new Date();
    oneYearAgo.setFullYear(currentYear -1);
 
-   if (dataParam.getTime <= oneYearAgo.getTime) {
+   if (dataParam.getTime() <= oneYearAgo.getTime()) {
       return "ancient";
    }
 
