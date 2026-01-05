@@ -1,6 +1,7 @@
 const extractContent = (content, start, end) => {
     if (Array.isArray(content)) {
-        if (!start && !end) return [];
+        if (!start && !end)
+            return [];
 
         const lower = content.map(c => c.toLowerCase());
         start = start.toLowerCase();
