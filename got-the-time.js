@@ -8,6 +8,5 @@ function printPrettyDate (dateParam) {
     const date = toDate.toDateString();
     const time = toDate.toTimeString();
 
-    return "Today is " + date + ", and the time is " + time;
-
+    console.log("Today is " + date + ", and the time is " + time);
 }
