@@ -37,8 +37,7 @@ function printPrettyDate (dateParam) {
 
 
 
-
-    console.log("Today is " + weekday[dayNumber] + ", " + month[monthNumber] + " " + day + ", " + year + ", and the time is " + toDate.toLocaleTimeString());
+    console.log("Today is " + weekday[dayNumber] + ", " + month[monthNumber] + " " + day + ", " + year + ", and the time is " + toDate.toLocaleTimeString([], {"hour": "2-digit", "minute": "2-digit", "second": "2-digit"}));
 }
 
 printPrettyDate(new Date())
