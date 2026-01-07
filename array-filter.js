@@ -5,7 +5,7 @@ function filterOutOddNumbers(numbers) {
 function filterObjectsByNameLength(names, len) {
 
     return names.filter(name => {
-        return name.length > len
+        return name.length <= len
     });
 }
 
