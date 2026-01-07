@@ -6,7 +6,10 @@ function convert2DArrayToObjectArray(array) {
 
 function convertArrayOfObjectsToStrings(array) {
     return array.map(row => {
-        const arraw = Object.entries(row).map(item => `${item[0]}: ${item[1]}`)
+        const arraw = Object.entries(row).map(item => {
+            const upperCaseLetter = item[0].charAt(0).toUpperCase() + item[0].slice(1)
+            return `${upperCaseLetter}: ${item[1]}`
+        })
         return arraw.join(", ")
     });
 }
