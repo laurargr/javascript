@@ -1,0 +1,22 @@
+function convert2DArrayToObjectArray(array) {
+
+    return array.map(([key, value]) => ({[key]: value}))
+
+}
+
+function convertArrayOfObjectsToStrings(array) {
+    return array.map(row => {
+        const arraw = Object.entries(row).map(item => `${item[0]}:${item[1]}`)
+        return arraw.join(",")
+    });
+}
+
+function concatenateStrings(array, leng) {
+    return array.map(item => {
+        if (item.length > leng) {
+           let name = item.toString().substring(0, leng)
+           return name + "..."
+        }
+        return item;
+    })
+}
