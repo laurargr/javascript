@@ -6,8 +6,8 @@ function convert2DArrayToObjectArray(array) {
 
 function convertArrayOfObjectsToStrings(array) {
     return array.map(row => {
-        const arraw = Object.entries(row).map(item => `${item[0]}:${item[1]}`)
-        return arraw.join(",")
+        const arraw = Object.entries(row).map(item => `${item[0]}: ${item[1]}`)
+        return arraw.join(", ")
     });
 }
 
@@ -20,3 +20,9 @@ function concatenateStrings(array, leng) {
         return item;
     })
 }
+const objects = [
+    { name: "Alice", age: 30, city: "New York" },
+    { name: "Bob", age: 25, city: "Los Angeles" },
+]
+
+console.log(convertArrayOfObjectsToStrings(objects))
