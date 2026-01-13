@@ -7,7 +7,7 @@ class Pet {
     }
 
     makeSound() {
-        console.log("I am " + this.species)
+        console.log("I am a " + this.species)
     }
 }
 
