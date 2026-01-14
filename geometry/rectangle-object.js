@@ -4,16 +4,16 @@ export const rectObj = {
     area : function (width, heigth) {
         return (this.width * this.height);
     },
-    parimeter : function (width, heigth) {
+    perimeter : function (width, heigth) {
       return  2 * (this.width + this.height)
     }
 
 }
 
 console.log(rectObj.area())
-console.log(rectObj.parimeter())
+console.log(rectObj.perimeter())
 
 rectObj.width = 10;
 rectObj.height = 10;
 console.log(rectObj.area())
-console.log(rectObj.parimeter())
+console.log(rectObj.perimeter())
