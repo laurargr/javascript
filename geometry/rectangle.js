@@ -11,3 +11,7 @@ export class Rectangle {
     }
 }
 
+const rectangle= new Rectangle(5, 3);
+
+console.log(rectangle.area())
+console.log(rectangle.perimeter())

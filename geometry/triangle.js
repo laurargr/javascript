@@ -16,6 +16,6 @@ class Triangle {
     }
 }
 
-const t = new Triangle(3, 4, 5);
-console.log(t.area())
-console.log(t.perimeter())
+const triangle = new Triangle(3, 4, 5);
+console.log(triangle.area())
+console.log(triangle.perimeter())
