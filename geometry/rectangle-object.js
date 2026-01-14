@@ -1,4 +1,4 @@
-const rectObj = {
+export const rectObj = {
     width: 50,
     height: 30,
     area : function (width, heigth) {
