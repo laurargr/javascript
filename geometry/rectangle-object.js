@@ -11,9 +11,9 @@ export const rectObj = {
 }
 
 console.log(rectObj.area())
-console.log(rectObj.parameters())
+console.log(rectObj.parameter())
 
 rectObj.width = 10;
 rectObj.height = 10;
 console.log(rectObj.area())
-console.log(rectObj.parameters())
+console.log(rectObj.parameter())
