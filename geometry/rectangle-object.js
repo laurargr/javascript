@@ -4,7 +4,7 @@ export const rectObj = {
     area : function (width, heigth) {
         return (this.width * this.height);
     },
-    parameters : function (width, heigth) {
+    parameter : function (width, heigth) {
       return  2 * (this.width + this.height)
     }
 
